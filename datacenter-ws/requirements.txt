@@ -22,7 +22,7 @@ djangorestframework==3.18.3
 djangorestframework_simplejwt==5.5.1
 drf-spectacular==0.30.0
 et_xmlfile==2.0.0
-filelock==4.2.4
+filelock==4.3.0
 fonttools==4.67.0
 fsspec==2026.9.0
 h11==0.16.0
